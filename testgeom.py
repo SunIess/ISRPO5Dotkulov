@@ -1,7 +1,7 @@
 import unittest
 import math
 from geometry import (
-    RecArea
+    RecArea,
     RecPerimeter,
     CircleArea,
     CirclePerimetr,
