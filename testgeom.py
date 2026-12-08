@@ -1,6 +1,6 @@
 import unittest
 import math
-from geometry import (
+from geom import (
     RecArea,
     RecPerimeter,
     CircleArea,
